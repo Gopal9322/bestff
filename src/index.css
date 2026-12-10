@@ -1,0 +1,184 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Baloo 2", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "Noto Sans Devanagari", "Baloo 2", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html, body {
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes catBounce {
+  0%, 100% {
+    transform: translateY(0) scale(1, 1);
+  }
+  45% {
+    transform: translateY(-10px) scale(0.98, 1.03);
+  }
+  55% {
+    transform: translateY(-10px) scale(0.98, 1.03);
+  }
+}
+
+@keyframes catWiggle {
+  0%, 100% {
+    transform: rotate(-2deg) scale(1);
+  }
+  50% {
+    transform: rotate(2.5deg) scale(1.03);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes giftShake {
+  0%, 100% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(-7deg) scale(1.04); }
+  40% { transform: rotate(7deg) scale(1.04); }
+  60% { transform: rotate(-5deg) scale(1.02); }
+  80% { transform: rotate(5deg) scale(1.02); }
+}
+
+@keyframes photoEmerge {
+  0% {
+    opacity: 0;
+    transform: translateY(72px) scale(0.45) rotate(-5deg);
+  }
+  65% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.03) rotate(1deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes memeGlare {
+  0%, 100% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.03) translateY(-4px);
+  }
+}
+
+.animate-cat-bounce {
+  animation: catBounce 2.2s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-cat-wiggle {
+  animation: catWiggle 2.8s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 3.2s ease-in-out infinite;
+}
+
+.animate-gift-shake {
+  animation: giftShake 0.45s ease-in-out;
+}
+
+.animate-photo-emerge {
+  animation: photoEmerge 0.55s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-meme-glare {
+  animation: memeGlare 2.6s ease-in-out infinite;
+}
+
+@keyframes startAurora {
+  0%, 100% {
+    transform: translate3d(-4%, -3%, 0) scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(4%, 3%, 0) scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes particleRise {
+  0% {
+    transform: translate3d(0, 16px, 0) scale(0.75);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  75% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(12px, -90px, 0) scale(1.15);
+    opacity: 0;
+  }
+}
+
+.animate-start-aurora {
+  animation: startAurora 8s ease-in-out infinite;
+}
+
+.animate-particle-rise {
+  animation: particleRise 6s ease-in-out infinite;
+}
+
+@keyframes balloonFloat {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  50% {
+    transform: translate3d(0, -14px, 0) rotate(2.5deg);
+  }
+}
+
+@keyframes neonGlowPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.06);
+    opacity: 1;
+  }
+}
+
+.animate-balloon-float {
+  animation: balloonFloat 4.8s ease-in-out infinite;
+}
+
+.animate-neon-glow-pulse {
+  animation: neonGlowPulse 2.4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-cat-bounce,
+  .animate-cat-wiggle,
+  .animate-float-slow,
+  .animate-gift-shake,
+  .animate-photo-emerge,
+  .animate-meme-glare,
+  .animate-start-aurora,
+  .animate-particle-rise,
+  .animate-balloon-float,
+  .animate-neon-glow-pulse {
+    animation: none !important;
+  }
+}

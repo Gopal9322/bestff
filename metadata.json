@@ -1,0 +1,6 @@
+{
+  "name": "पेंटर ची Birthday Party Challenge 😂",
+  "description": "एक मजेदार मराठी २डी बर्थडे अॅडव्हेंचर गेम ज्यात केक पकडणे, फुगे फोडणे, गिफ्ट शोधणे आणि शेवटी वायरल मांजर सरप्राईज आहे!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
